@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f0eb">
+  <meta name="description" content="Проект Li Project — архитектура и дизайн пространства.">
+  <title>Проект — Li Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body class="project-page">
+  <div class="page-progress" aria-hidden="true"><span id="pageProgress"></span></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="index.html" aria-label="Li Project — главная"><span class="brand-mark" aria-hidden="true"><i></i><b></b></span><span class="brand-name">LI<span>PROJECT</span></span></a>
+    <nav class="desktop-nav" aria-label="Основная навигация"><a href="index.html#projects">Проекты</a><a href="index.html#services">Услуги</a><a href="index.html#about">Студия</a><a href="index.html#contact">Контакты</a></nav>
+    <a class="header-cta" href="index.html#contact">Обсудить проект <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+  </header>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация"><a href="index.html#projects">Проекты <span>01</span></a><a href="index.html#services">Услуги <span>02</span></a><a href="index.html#about">Студия <span>03</span></a><a href="index.html#contact">Контакты <span>04</span></a></nav>
+  <main id="projectContent" class="project-content"><div class="project-loading">Загружаем проект…</div></main>
+  <footer class="site-footer section-wrap"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><b></b></span><span class="brand-name">LI<span>PROJECT</span></span></a><span>© <span id="yearNow"></span> LI PROJECT</span><a href="#top">НАВЕРХ ↑</a></footer>
+  <script src="assets/projects.js"></script><script src="assets/config.js"></script><script src="assets/project-page.js"></script>
+</body>
+</html>
