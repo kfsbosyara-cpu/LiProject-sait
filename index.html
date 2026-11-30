@@ -3,124 +3,145 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f2f0eb">
-  <meta name="description" content="Li Project — архитектура, планировки и дизайн пространств. Портфолио концептуальных проектов.">
-  <title>Li Project — архитектура и дизайн</title>
+  <meta name="theme-color" content="#111310">
+  <meta name="description" content="Li Project — архитектура, планировки и дизайн пространств. Форма, свет и характер в каждом проекте.">
+  <title>Li Project — пространство с характером</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
+  <div class="noise" aria-hidden="true"></div>
   <div class="page-progress" aria-hidden="true"><span id="pageProgress"></span></div>
+
   <header class="site-header" id="top">
     <a class="brand" href="index.html" aria-label="Li Project — главная">
-      <span class="brand-mark" aria-hidden="true"><i></i><b></b></span>
-      <span class="brand-name">LI<span>PROJECT</span></span>
+      <span class="brand-symbol" aria-hidden="true"><i></i><b></b><em></em></span>
+      <span class="brand-word">LI<span>PROJECT</span></span>
     </a>
     <nav class="desktop-nav" aria-label="Основная навигация">
-      <a href="#projects">Проекты</a>
-      <a href="#services">Услуги</a>
-      <a href="#about">Студия</a>
-      <a href="#contact">Контакты</a>
+      <a href="#projects">Проекты <sup>01</sup></a>
+      <a href="#services">Направления <sup>02</sup></a>
+      <a href="#studio">Студия <sup>03</sup></a>
     </nav>
-    <a class="header-cta" href="#contact">Обсудить проект <span>↗</span></a>
+    <a class="header-cta" href="#contact">Обсудить идею <span>↗</span></a>
     <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
   </header>
   <nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация">
     <a href="#projects">Проекты <span>01</span></a>
-    <a href="#services">Услуги <span>02</span></a>
-    <a href="#about">Студия <span>03</span></a>
-    <a href="#contact">Контакты <span>04</span></a>
+    <a href="#services">Направления <span>02</span></a>
+    <a href="#studio">Студия <span>03</span></a>
+    <a href="#contact">Контакт <span>04</span></a>
   </nav>
 
   <main>
-    <section class="hero section-wrap">
-      <div class="hero-copy reveal">
-        <p class="eyebrow"><span class="eyebrow-line"></span> Архитектура · Планировки · Дизайн</p>
-        <h1>Пространство,<br><em>которое</em> чувствует.</h1>
-        <div class="hero-bottomline">
-          <p>Создаём продуманные пространства<br>для жизни, работы и вдохновения.</p>
-          <a class="round-link" href="#projects" aria-label="Перейти к проектам">↓</a>
+    <section class="hero section-wrap" aria-labelledby="heroTitle">
+      <div class="hero-topline"><span>АРХИТЕКТУРА / ИНТЕРЬЕР / СРЕДА</span><span>EST. MMXXVI — RUSSIA</span></div>
+      <div class="hero-layout">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Пространство начинается с идеи</p>
+          <h1 id="heroTitle">Не просто<br>форма.<br><em>Характер.</em></h1>
+          <div class="hero-bottomline">
+            <p>Проектируем пространства,<br>в которых хочется оставаться.</p>
+            <a class="scroll-cue" href="#manifesto" aria-label="Листать вниз"><span>ЛИСТАТЬ</span><b>↓</b></a>
+          </div>
+        </div>
+        <div class="hero-visual reveal reveal-delay">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1900&q=90" alt="Скульптурный современный интерьер с натуральными материалами" fetchpriority="high">
+          <div class="hero-image-shade"></div>
+          <div class="hero-image-top"><span>LI / 001</span><span>STUDY OF SPACE</span></div>
+          <div class="hero-image-bottom"><span>01 — 06</span><span>ARCHITECTURE & DESIGN</span></div>
+          <div class="hero-orbit" aria-hidden="true"><span>FORM / LIGHT / LIFE</span></div>
         </div>
       </div>
-      <div class="hero-visual reveal reveal-delay">
-        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=88" alt="Светлый современный интерьер с натуральными материалами" fetchpriority="high">
-        <div class="hero-image-caption"><span>LI PROJECT / 2026</span><span>01 — 06</span></div>
-        <div class="hero-stamp"><span>FORM</span><span>FOLLOWS</span><span>FEELING.</span></div>
-      </div>
-      <div class="hero-index"><span>01</span><span class="index-line"></span><span>SCROLL TO EXPLORE</span></div>
+      <div class="hero-foot"><span>01 / ВИЗУАЛЬНЫЙ ЯЗЫК</span><span class="hero-foot-line"></span><span>SCROLL TO EXPLORE ↓</span></div>
     </section>
 
-    <section class="intro section-wrap reveal">
-      <p class="section-kicker">01 / Подход</p>
-      <div class="intro-content">
-        <h2>Не просто стены.<br><span>Целая история</span> вашего пространства.</h2>
-        <div class="intro-note"><p>Li Project объединяет эстетику и функциональность. Мы продумываем пространство целиком — от первой идеи и планировки до деталей, которые создают ощущение дома.</p><a class="text-link" href="#about">Познакомиться со студией <span>↗</span></a></div>
+    <div class="ticker" aria-label="Направления студии"><div class="ticker-track"><span>АРХИТЕКТУРА</span><i>✳</i><span>ПЛАНИРОВКА</span><i>✳</i><span>ИНТЕРЬЕР</span><i>✳</i><span>СВЕТ И МАТЕРИАЛ</span><i>✳</i><span>АРХИТЕКТУРА</span><i>✳</i><span>ПЛАНИРОВКА</span><i>✳</i><span>ИНТЕРЬЕР</span><i>✳</i><span>СВЕТ И МАТЕРИАЛ</span><i>✳</i></div></div>
+
+    <section class="manifesto section-wrap reveal" id="manifesto">
+      <div class="section-rail"><span>02 / ФИЛОСОФИЯ</span><span class="rail-mark">✳</span></div>
+      <div class="manifesto-main">
+        <p class="manifesto-lead">Мы не заполняем метры.</p>
+        <h2>Мы создаём<br><em>ощущение</em><br>места.</h2>
       </div>
+      <div class="manifesto-aside"><span class="vertical-word">LI PROJECT — APPROACH</span><p>Архитектура для нас — диалог между человеком и пространством. Мы ищем точный баланс функции, эмоции и формы, чтобы каждый метр имел смысл.</p><a class="line-link" href="#studio">Узнать о подходе <span>↗</span></a></div>
+      <div class="manifesto-number">L<span>/</span>P</div>
     </section>
 
     <section class="projects-section section-wrap" id="projects">
       <div class="section-heading reveal">
-        <div><p class="section-kicker">02 / Портфолио</p><h2>Избранные <em>проекты</em></h2></div>
-        <p class="section-side-note">Пространства с характером.<br>Идеи, воплощённые в форму.</p>
+        <div><p class="section-kicker">03 / ПОРТФОЛИО</p><h2>Пространства<br><em>с историей.</em></h2></div>
+        <p class="section-side-note">Каждый проект — отдельный мир.<br>Выберите, с какого начать.</p>
       </div>
-      <div class="project-filters reveal" role="group" aria-label="Фильтр проектов">
-        <button class="filter-btn is-active" type="button" data-filter="all">Все <span>06</span></button>
-        <button class="filter-btn" type="button" data-filter="house">Дома</button>
-        <button class="filter-btn" type="button" data-filter="apartment">Квартиры</button>
-        <button class="filter-btn" type="button" data-filter="commercial">Коммерция</button>
+      <div class="project-toolbar reveal">
+        <div class="project-filters" role="group" aria-label="Фильтр проектов">
+          <button class="filter-btn is-active" type="button" data-filter="all">Все <span>06</span></button>
+          <button class="filter-btn" type="button" data-filter="house">Дома</button>
+          <button class="filter-btn" type="button" data-filter="apartment">Квартиры</button>
+          <button class="filter-btn" type="button" data-filter="commercial">Коммерция</button>
+        </div>
+        <span class="toolbar-note">SELECT A PROJECT <b>↘</b></span>
       </div>
       <div class="project-grid" id="projectGrid" aria-live="polite"></div>
-      <p class="portfolio-disclaimer">Изображения в демонстрационных карточках используются для показа концепции сайта. Это не заявка на авторство или реализацию объектов Li Project.</p>
+      <p class="portfolio-disclaimer"><span>NOTE / 01</span> Представленные изображения и описания — демонстрационные концепции для показа визуального направления сайта, а не подтверждение реализованных объектов Li Project.</p>
     </section>
 
-    <section class="statement section-wrap reveal">
-      <div class="statement-top"><span>LI / PHILOSOPHY</span><span>02—26</span></div>
-      <p>Хорошая архитектура<br>начинается с <em>внимания</em><br>к человеку.</p>
-      <div class="statement-bottom"><span class="statement-dot"></span><span>Форма. Свет. Материал. Баланс.</span></div>
+    <section class="interlude reveal" aria-label="Принцип работы">
+      <div class="interlude-image"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1800&q=85" alt="Натуральные материалы и свет в интерьере" loading="lazy"></div>
+      <div class="interlude-content"><span class="section-kicker">04 / ПРИНЦИП</span><p>Меньше<br>случайного.<br><em>Больше смысла.</em></p><span class="interlude-caption">THE ART OF INTENTIONAL SPACE</span></div>
+      <span class="interlude-index">LI / 002</span>
     </section>
 
     <section class="services-section section-wrap" id="services">
       <div class="section-heading reveal">
-        <div><p class="section-kicker">03 / Что мы делаем</p><h2>От идеи<br><em>до деталей</em></h2></div>
-        <p class="section-side-note">Выберите формат работы<br>или объедините услуги.</p>
+        <div><p class="section-kicker">05 / НАПРАВЛЕНИЯ</p><h2>От идеи<br><em>до деталей.</em></h2></div>
+        <p class="section-side-note">Три направления.<br>Один цельный результат.</p>
       </div>
-      <div class="services-list reveal">
-        <article class="service-row"><span class="service-number">01</span><div><h3>Планировка</h3><p>Логика пространства, сценарии жизни и удобство каждого метра.</p></div><div class="service-price"><strong>5 000 ₽</strong><span>за м²</span></div><span class="service-arrow">↗</span></article>
-        <article class="service-row"><span class="service-number">02</span><div><h3>Дизайн-проект</h3><p>Целостная визуальная концепция, материалы, свет и детали.</p></div><div class="service-price"><strong>7 000 ₽</strong><span>за м²</span></div><span class="service-arrow">↗</span></article>
-        <article class="service-row"><span class="service-number">03</span><div><h3>Планировка + дизайн</h3><p>Комплексный подход — от организации пространства до его образа.</p></div><div class="service-price"><strong>12 000 ₽</strong><span>за м²</span></div><span class="service-arrow">↗</span></article>
+      <div class="services-layout">
+        <div class="services-intro reveal"><span class="services-symbol">L<span>—</span>P</span><p>Выстраиваем пространство от общего сценария до точного ощущения каждого элемента.</p><span class="services-small">CHOOSE YOUR FORMAT / 2026</span></div>
+        <div class="services-list reveal reveal-delay">
+          <article class="service-row"><span class="service-number">01</span><div class="service-copy"><h3>Планировка</h3><p>Логика пространства, сценарии жизни и удобство каждого метра.</p></div><div class="service-price"><strong>5 000 ₽</strong><span>ЗА М²</span></div><span class="service-arrow">↗</span></article>
+          <article class="service-row"><span class="service-number">02</span><div class="service-copy"><h3>Дизайн-проект</h3><p>Целостная визуальная концепция, материалы, свет и детали.</p></div><div class="service-price"><strong>7 000 ₽</strong><span>ЗА М²</span></div><span class="service-arrow">↗</span></article>
+          <article class="service-row"><span class="service-number">03</span><div class="service-copy"><h3>Планировка + дизайн</h3><p>Комплексный подход — от организации пространства до его образа.</p></div><div class="service-price"><strong>12 000 ₽</strong><span>ЗА М²</span></div><span class="service-arrow">↗</span></article>
+          <p class="price-note">Стоимость ориентировочная. Итоговая цена зависит от площади, состава и сложности проекта.</p>
+        </div>
       </div>
-      <p class="price-note">Указана ориентировочная стоимость. Итоговая цена зависит от площади, состава и сложности проекта.</p>
     </section>
 
     <section class="calculator-section section-wrap" id="calculator">
-      <div class="calculator-copy reveal"><p class="section-kicker">04 / Предварительный расчёт</p><h2>Давайте оценим<br><em>вашу идею.</em></h2><p>Укажите площадь и формат услуги — калькулятор покажет ориентировочную стоимость.</p></div>
+      <div class="calculator-heading reveal"><p class="section-kicker">06 / БЫСТРЫЙ РАСЧЁТ</p><h2>У идеи есть<br><em>масштаб.</em></h2><p>Задайте площадь и формат работы — оценим ориентир.</p></div>
       <div class="calculator-card reveal reveal-delay">
-        <label for="areaInput">Площадь объекта, м²</label>
-        <div class="area-input-wrap"><input id="areaInput" type="number" min="1" max="10000" value="80" inputmode="numeric"><span>м²</span></div>
-        <label for="serviceSelect">Что необходимо?</label>
+        <div class="calc-card-top"><span>LI / ESTIMATE</span><span>01—03</span></div>
+        <label for="areaInput">Площадь объекта</label>
+        <div class="area-input-wrap"><input id="areaInput" type="number" min="1" max="10000" value="80" inputmode="numeric"><span>М²</span></div>
+        <label for="serviceSelect">Формат проекта</label>
         <select id="serviceSelect"><option value="5000">Планировка</option><option value="7000">Дизайн-проект</option><option value="12000" selected>Планировка + дизайн</option></select>
-        <div class="calc-result"><span>Ориентировочная стоимость</span><strong id="calcTotal">960 000 ₽</strong></div>
-        <a class="button button-dark" href="#contact">Обсудить расчёт <span>↗</span></a>
+        <div class="calc-result"><span>ПРЕДВАРИТЕЛЬНАЯ ОЦЕНКА</span><strong id="calcTotal">960 000 ₽</strong></div>
+        <a class="button button-rust" href="#contact">Обсудить проект <span>↗</span></a>
         <p class="calc-footnote">Расчёт предварительный и не является публичной офертой.</p>
       </div>
+      <div class="calculator-ghost" aria-hidden="true">L/P</div>
     </section>
 
-    <section class="about-section section-wrap" id="about">
-      <div class="about-image reveal"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85" alt="Архитектурные детали современного интерьера" loading="lazy"><span>DETAIL / 001</span></div>
-      <div class="about-copy reveal reveal-delay"><p class="section-kicker">05 / Li Project</p><h2>Красота<br>в <em>продуманном.</em></h2><p>Мы верим, что архитектура должна быть не только выразительной, но и понятной человеку. Поэтому в каждом решении важны пропорции, естественный свет, материалы и повседневные привычки.</p><p class="about-signature">LI PROJECT — пространство начинается с идеи.</p><a class="text-link" href="#contact">Начать свой проект <span>↗</span></a></div>
+    <section class="studio-section section-wrap" id="studio">
+      <div class="studio-visual reveal"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1500&q=88" alt="Сдержанный интерьер с тактильными фактурами" loading="lazy"><span class="image-label">MATERIAL STUDY / 03</span><span class="studio-stamp">LESS<br><em>BUT</em><br>BETTER.</span></div>
+      <div class="studio-copy reveal reveal-delay"><p class="section-kicker">07 / LI PROJECT</p><h2>У пространства<br>должен быть<br><em>свой голос.</em></h2><p>Мы соединяем эстетику и функциональность, чтобы создавать не просто красивые изображения, а продуманные сценарии жизни. Внимание к пропорциям, свету и материалам становится основой каждого решения.</p><div class="studio-facts"><div><strong>01</strong><span>Сначала смысл</span></div><div><strong>02</strong><span>Затем форма</span></div><div><strong>03</strong><span>В каждой детали — баланс</span></div></div><a class="line-link" href="#contact">Обсудить вашу задачу <span>↗</span></a></div>
     </section>
 
-    <section class="contact-section section-wrap" id="contact">
-      <div class="contact-top"><p class="section-kicker">06 / Следующий шаг</p><span>LET'S CREATE SOMETHING MEANINGFUL</span></div>
-      <h2 class="reveal">Есть идея?<br><em>Давайте обсудим.</em></h2>
-      <div class="contact-bottom"><p>Расскажите о пространстве, которое хотите создать. Мы поможем превратить идею в понятный план.</p><div class="contact-placeholder"><span>КОНТАКТЫ СТУДИИ</span><strong>Добавим ваш Telegram или телефон</strong><small>Перед публикацией укажите реальные контактные данные в файле assets/config.js.</small></div></div>
+    <section class="contact-section" id="contact">
+      <div class="contact-inner section-wrap reveal">
+        <div class="contact-top"><span class="section-kicker">08 / НАЧАТЬ ДИАЛОГ</span><span>HAVE A SPACE IN MIND?</span></div>
+        <h2>Создадим<br><em>необычное.</em></h2>
+        <div class="contact-bottom"><p>Расскажите о своей идее — вместе найдём форму, в которой ей будет хорошо.</p><a class="contact-link" id="contactLink" href="mailto:hello@example.com">Обсудить проект <span>↗</span></a></div>
+        <div class="contact-orbit" aria-hidden="true">LI / PROJECT / LI / PROJECT /</div>
+      </div>
     </section>
   </main>
 
-  <footer class="site-footer section-wrap"><a class="brand brand-footer" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><b></b></span><span class="brand-name">LI<span>PROJECT</span></span></a><span>© <span id="yearNow"></span> LI PROJECT</span><a href="#top">НАВЕРХ ↑</a></footer>
+  <footer class="site-footer section-wrap"><a class="brand brand-footer" href="#top"><span class="brand-symbol" aria-hidden="true"><i></i><b></b><em></em></span><span class="brand-word">LI<span>PROJECT</span></span></a><span>© <span id="yearNow"></span> LI PROJECT</span><a class="footer-top" href="#top">В НАЧАЛО ↑</a></footer>
 
   <script src="assets/projects.js"></script>
   <script src="assets/config.js"></script>
