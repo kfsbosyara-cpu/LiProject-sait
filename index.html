@@ -3,220 +3,148 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111310">
-  <meta name="description" content="Li Project — архитектура, планировки и дизайн пространств. Форма, свет и характер в каждом проекте.">
-  <title>Li Project — пространство с характером</title>
+  <meta name="theme-color" content="#162c2a">
+  <meta name="description" content="Li Project — архитектура, планировки и интерьерный дизайн. Пространства с собственным характером.">
+  <title>Li Project — пространство со смыслом</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=IBM+Plex+Mono:wght@400;500&family=Onest:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
-<body>
-  <div class="noise" aria-hidden="true"></div>
-  <div class="page-progress" aria-hidden="true"><span id="pageProgress"></span></div>
+<body class="home-page">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress"><span id="pageProgress"></span></div>
 
-  <header class="site-header" id="top">
-    <a class="brand" href="index.html" aria-label="Li Project — главная">
-      <span class="brand-symbol" aria-hidden="true"><i></i><b></b><em></em></span>
-      <span class="brand-word">LI<span>PROJECT</span></span>
+  <header class="topbar" id="top">
+    <a class="wordmark" href="index.html" aria-label="Li Project — на главную">
+      <span class="wordmark-symbol"><i></i><b></b></span>
+      <span class="wordmark-name">li<span>project</span></span>
     </a>
-    <nav class="desktop-nav" aria-label="Основная навигация">
-      <a href="#projects">Проекты <sup>01</sup></a>
-      <a href="#services">Услуги <sup>02</sup></a>
-      <a href="#atelier">Атмосфера <sup>03</sup></a>
-      <a href="#studio">Студия <sup>04</sup></a>
+    <nav class="main-nav" aria-label="Главная навигация">
+      <a href="#projects">Избранное <small>01</small></a>
+      <a href="#services">Практика <small>02</small></a>
+      <a href="#moodbook">Материалы <small>03</small></a>
+      <a href="#studio">Подход <small>04</small></a>
     </nav>
-    <a class="header-cta" href="#contact">Обсудить идею <span>↗</span></a>
-    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+    <a class="top-contact" href="#brief">Обсудить проект <span>↗</span></a>
+    <button class="nav-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
   </header>
-  <nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация">
-    <a href="#projects">Проекты <span>01</span></a>
-    <a href="#services">Услуги <span>02</span></a>
-    <a href="#atelier">Атмосфера <span>03</span></a>
-    <a href="#studio">Студия <span>04</span></a>
-    <a href="#contact">Контакт <span>05</span></a>
+  <nav class="mobile-menu" id="mobileNav" aria-label="Мобильная навигация">
+    <a href="#projects">Избранное <b>01</b></a><a href="#services">Практика <b>02</b></a><a href="#moodbook">Материалы <b>03</b></a><a href="#studio">Подход <b>04</b></a><a href="#brief">Обсудить проект <b>↗</b></a>
   </nav>
 
   <main>
-    <section class="hero section-wrap" aria-labelledby="heroTitle">
-      <div class="hero-topline"><span>АРХИТЕКТУРА / ИНТЕРЬЕР / СРЕДА</span><span>EST. MMXXVI — RUSSIA</span></div>
-      <div class="hero-layout">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-topline"><span>LI PROJECT / INDEPENDENT SPATIAL PRACTICE</span><span>АРХИТЕКТУРА · ИНТЕРЬЕР · СРЕДА</span></div>
+      <div class="hero-grid">
         <div class="hero-copy reveal">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> Пространство начинается с идеи</p>
-          <h1 id="heroTitle">Не просто<br>форма.<br><em>Характер.</em></h1>
-          <div class="hero-bottomline">
-            <p>Проектируем пространства,<br>в которых хочется оставаться.</p>
-            <a class="scroll-cue" href="#manifesto" aria-label="Листать вниз"><span>ЛИСТАТЬ</span><b>↓</b></a>
+          <p class="eyebrow"><span class="eyebrow-mark">✳</span> Пространство — это личная история</p>
+          <h1 id="heroTitle">Место,<br>в котором<br><em>есть вы.</em></h1>
+          <div class="hero-bottom">
+            <p>Проектируем архитектуру и интерьеры,<br>отталкиваясь от человека, а не шаблона.</p>
+            <a href="#projects" class="round-link" aria-label="Смотреть проекты"><span>Смотреть<br>проекты</span><b>↘</b></a>
           </div>
+          <div class="hero-index"><span>01</span><i></i><span>06 / PORTFOLIO STUDIES</span></div>
         </div>
-        <div class="hero-visual reveal reveal-delay">
-          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1900&q=90" alt="Скульптурный современный интерьер с натуральными материалами" fetchpriority="high">
-          <div class="hero-image-shade"></div>
-          <div class="hero-image-top"><span>LI / 001</span><span>STUDY OF SPACE</span></div>
-          <div class="hero-image-bottom"><span>01 — 06</span><span>ARCHITECTURE & DESIGN</span></div>
-          <div class="hero-orbit" aria-hidden="true"><span>FORM / LIGHT / LIFE</span></div>
+        <div class="hero-art reveal reveal-delay">
+          <div class="hero-image-wrap">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1900&q=90" alt="Архитектурный интерьер с натуральными материалами и светом" fetchpriority="high">
+            <span class="image-corner image-corner-tl">LP—001 / STUDY</span>
+            <span class="image-corner image-corner-br">FORM FOLLOWS LIFE</span>
+          </div>
+          <div class="hero-orbit"><span>FORM<br>LIGHT<br>LIFE</span><i>✳</i></div>
+          <div class="hero-side-note">СОЗДАЁМ НЕ ПОХОЖЕЕ. СОЗДАЁМ ВАШЕ.</div>
         </div>
       </div>
-      <div class="hero-foot"><span>01 / ВИЗУАЛЬНЫЙ ЯЗЫК</span><span class="hero-foot-line"></span><span>SCROLL TO EXPLORE ↓</span></div>
+      <div class="hero-bottomline"><span>МОСКВА / РАБОТАЕМ С ПРОЕКТАМИ РАЗНОГО МАСШТАБА</span><span>ЛИСТАЙТЕ, ЧТОБЫ УЗНАТЬ БОЛЬШЕ ↓</span></div>
     </section>
 
-    <div class="ticker" aria-label="Направления студии"><div class="ticker-track"><span>АРХИТЕКТУРА</span><i>✳</i><span>ПЛАНИРОВКА</span><i>✳</i><span>ИНТЕРЬЕР</span><i>✳</i><span>СВЕТ И МАТЕРИАЛ</span><i>✳</i><span>АРХИТЕКТУРА</span><i>✳</i><span>ПЛАНИРОВКА</span><i>✳</i><span>ИНТЕРЬЕР</span><i>✳</i><span>СВЕТ И МАТЕРИАЛ</span><i>✳</i></div></div>
+    <div class="ribbon" aria-hidden="true"><div class="ribbon-track"><span>ПРОСТРАНСТВО ДОЛЖНО ЧУВСТВОВАТЬСЯ</span><i>✳</i><span>ПРОСТРАНСТВО ДОЛЖНО ЧУВСТВОВАТЬСЯ</span><i>✳</i><span>ПРОСТРАНСТВО ДОЛЖНО ЧУВСТВОВАТЬСЯ</span><i>✳</i></div></div>
 
-    <section class="manifesto section-wrap reveal" id="manifesto">
-      <div class="section-rail"><span>02 / ФИЛОСОФИЯ</span><span class="rail-mark">✳</span></div>
-      <div class="manifesto-main">
-        <p class="manifesto-lead">Мы не заполняем метры.</p>
-        <h2>Мы создаём<br><em>ощущение</em><br>места.</h2>
+    <section class="statement section-pad" id="studio">
+      <div class="section-stamp"><span>01 / НАШ ПОДХОД</span><span class="stamp-dot">✳</span></div>
+      <div class="statement-grid">
+        <div class="statement-title reveal"><p class="tiny-label">НЕ ПРО ДЕКОР. ПРО ОЩУЩЕНИЕ.</p><h2>Архитектура<br>начинается<br><em>с вопроса.</em></h2></div>
+        <div class="statement-text reveal reveal-delay"><span class="statement-mark">“</span><p>Как вы хотите жить? Что должно происходить в этом пространстве? Где будет утренний свет, где нужна тишина, а где — место для встреч?</p><p>Мы ищем ответы в планировке, пропорциях, материалах и свете. Так рождается пространство, которое не просто выглядит — оно работает на вашу жизнь.</p><a class="text-link" href="#services">Посмотреть, что мы делаем <b>↗</b></a></div>
       </div>
-      <div class="manifesto-aside"><span class="vertical-word">LI PROJECT — APPROACH</span><p>Архитектура для нас — диалог между человеком и пространством. Мы ищем точный баланс функции, эмоции и формы, чтобы каждый метр имел смысл.</p><a class="line-link" href="#studio">Узнать о подходе <span>↗</span></a></div>
-      <div class="manifesto-number">L<span>/</span>P</div>
+      <div class="statement-foot"><span>HUMAN FIRST / ALWAYS</span><span>LI PROJECT — 2026</span></div>
     </section>
 
-    <section class="projects-section section-wrap" id="projects">
-      <div class="section-heading reveal">
-        <div><p class="section-kicker">03 / ПОРТФОЛИО</p><h2>Пространства<br><em>с историей.</em></h2></div>
-        <p class="section-side-note">Каждый проект — отдельный мир.<br>Выберите, с какого начать.</p>
-      </div>
-      <div class="project-toolbar reveal">
-        <div class="project-filters" role="group" aria-label="Фильтр проектов">
-          <button class="filter-btn is-active" type="button" data-filter="all">Все <span>06</span></button>
-          <button class="filter-btn" type="button" data-filter="house">Дома</button>
-          <button class="filter-btn" type="button" data-filter="apartment">Квартиры</button>
-          <button class="filter-btn" type="button" data-filter="commercial">Коммерция</button>
+    <section class="projects section-pad" id="projects">
+      <div class="section-head reveal"><div><p class="tiny-label">02 / ИЗБРАННЫЕ РАБОТЫ</p><h2>Не коллекция.<br><em>Характеры.</em></h2></div><p class="head-note">Каждый объект начинается<br>с отдельной задачи и своего контекста.</p></div>
+      <div class="project-controls reveal">
+        <div class="filter-list" role="group" aria-label="Фильтр проектов">
+          <button class="filter-button is-active" data-filter="all" type="button">Все работы <sup>06</sup></button>
+          <button class="filter-button" data-filter="house" type="button">Дома</button>
+          <button class="filter-button" data-filter="apartment" type="button">Квартиры</button>
+          <button class="filter-button" data-filter="commercial" type="button">Коммерция</button>
         </div>
-        <span class="toolbar-note">SELECT A PROJECT <b>↘</b></span>
+        <span class="control-note">ВЫБЕРИТЕ ПРОЕКТ <b>↓</b></span>
       </div>
       <div class="project-grid" id="projectGrid" aria-live="polite"></div>
-      <p class="portfolio-disclaimer"><span>NOTE / 01</span> Представленные изображения и описания — демонстрационные концепции для показа визуального направления сайта, а не подтверждение реализованных объектов Li Project.</p>
+      <div class="portfolio-foot"><span>LP / PORTFOLIO INDEX</span><p>Сейчас здесь представлены демонстрационные концепции. Они показывают подход к визуализации и структуру портфолио, но не заявляются как реализованные объекты студии.</p></div>
     </section>
 
-    <section class="interlude reveal" aria-label="Принцип работы">
-      <div class="interlude-image"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1800&q=85" alt="Натуральные материалы и свет в интерьере" loading="lazy"></div>
-      <div class="interlude-content"><span class="section-kicker">04 / ПРИНЦИП</span><p>Меньше<br>случайного.<br><em>Больше смысла.</em></p><span class="interlude-caption">THE ART OF INTENTIONAL SPACE</span></div>
-      <span class="interlude-index">LI / 002</span>
+    <section class="intermission">
+      <div class="intermission-image"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=2000&q=88" alt="Свет, дерево и фактура камня в современном интерьере" loading="lazy"></div>
+      <div class="intermission-shade"></div>
+      <div class="intermission-content reveal"><span>МАТЕРИЯ / СВЕТ / ПРОПОРЦИЯ</span><h2>Красота<br>не должна<br><em>мешать жить.</em></h2><p>Эстетика становится сильной, когда у каждого решения есть причина.</p></div>
+      <span class="intermission-index">LP / FIELD NOTES / 02</span>
     </section>
 
-    <section class="services-section section-wrap" id="services">
-      <div class="section-heading reveal">
-        <div><p class="section-kicker">05 / НАПРАВЛЕНИЯ</p><h2>От идеи<br><em>до деталей.</em></h2></div>
-        <p class="section-side-note">Три направления.<br>Один цельный результат.</p>
+    <section class="services section-pad" id="services">
+      <div class="section-head reveal"><div><p class="tiny-label">03 / ЧТО МЫ ДЕЛАЕМ</p><h2>Три способа<br><em>начать.</em></h2></div><p class="head-note">Выберите направление —<br>откроем подробности и возможный состав работ.</p></div>
+      <div class="services-intro reveal"><span class="services-bigmark">L<span>·</span>P</span><p>Мы не продаём фиксированные пакеты. Сначала разбираемся в задаче, затем предлагаем объём работы, который действительно нужен.</p></div>
+      <div class="service-list reveal">
+        <button class="service-card" type="button" data-service="planning" aria-haspopup="dialog"><span class="service-no">01</span><span class="service-main"><small>FUNCTION / FLOW / ZONING</small><strong>Планировка</strong><em>Продумать, как пространство работает.</em></span><span class="service-arrow">↗</span></button>
+        <button class="service-card" type="button" data-service="design" aria-haspopup="dialog"><span class="service-no">02</span><span class="service-main"><small>LIGHT / MATERIAL / MOOD</small><strong>Дизайн интерьера</strong><em>Найти его визуальный язык и атмосферу.</em></span><span class="service-arrow">↗</span></button>
+        <button class="service-card" type="button" data-service="full" aria-haspopup="dialog"><span class="service-no">03</span><span class="service-main"><small>FROM PLAN TO DETAIL</small><strong>Комплексный проект</strong><em>Связать функцию, форму и детали в одно целое.</em></span><span class="service-arrow">↗</span></button>
       </div>
-      <div class="services-layout">
-        <div class="services-intro reveal"><span class="services-symbol">L<span>—</span>P</span><p>Выстраиваем пространство от общего сценария до точного ощущения каждого элемента.</p><span class="services-small">CHOOSE YOUR FORMAT / 2026</span></div>
-        <div class="services-list reveal reveal-delay">
-          <button class="service-row" type="button" data-service="planning" aria-haspopup="dialog">
-            <span class="service-number">01</span>
-            <span class="service-copy"><span class="service-overline">ПРОСТРАНСТВО И ЛОГИКА</span><strong>Планировка</strong><span class="service-description">Сценарии жизни, зонирование и точная организация каждого метра.</span></span>
-            <span class="service-action">Изучить услугу <i>↗</i></span>
-          </button>
-          <button class="service-row" type="button" data-service="design" aria-haspopup="dialog">
-            <span class="service-number">02</span>
-            <span class="service-copy"><span class="service-overline">ОБРАЗ И АТМОСФЕРА</span><strong>Дизайн интерьера</strong><span class="service-description">Материалы, свет, цвет и детали, собранные в цельную историю.</span></span>
-            <span class="service-action">Изучить услугу <i>↗</i></span>
-          </button>
-          <button class="service-row" type="button" data-service="full" aria-haspopup="dialog">
-            <span class="service-number">03</span>
-            <span class="service-copy"><span class="service-overline">ОТ ПЛАНА ДО ОБРАЗА</span><strong>Комплексный проект</strong><span class="service-description">Связанный процесс: от первых планировочных решений до деталей интерьера.</span></span>
-            <span class="service-action">Изучить услугу <i>↗</i></span>
-          </button>
-          <p class="services-footnote">Состав работ формируется под конкретную задачу — после знакомства с объектом, исходными данными и ожиданиями.</p>
+      <p class="service-disclaimer">Состав работ, сроки и стоимость определяются индивидуально — после знакомства с объектом, исходными данными и ожиданиями.</p>
+    </section>
+
+    <section class="moodbook section-pad" id="moodbook">
+      <div class="moodbook-head reveal"><div><p class="tiny-label">04 / MATERIAL PLAYGROUND</p><h2>Почувствуйте<br><em>материал.</em></h2></div><p>Не выбирайте стиль по названию.<br>Посмотрите, какое настроение вам ближе.</p></div>
+      <div class="moodbook-layout reveal">
+        <div class="moodbook-visual"><img id="moodImage" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=88" alt="Тёплый интерьер с натуральными материалами"><span class="mood-image-note" id="moodImageNote">01 / WOOD · LIMESTONE · SOFT LIGHT</span><span class="mood-image-counter" id="moodImageCounter">01 — 03</span></div>
+        <div class="moodbook-info"><div class="mood-switches" role="group" aria-label="Выбор настроения"><button class="mood-switch is-active" type="button" data-mood="earth" aria-pressed="true"><span>01</span> Тёплая сдержанность <b>↗</b></button><button class="mood-switch" type="button" data-mood="sculpt" aria-pressed="false"><span>02</span> Скульптурная тишина <b>↗</b></button><button class="mood-switch" type="button" data-mood="classic" aria-pressed="false"><span>03</span> Новая классика <b>↗</b></button></div>
+          <div class="mood-copy" aria-live="polite"><span class="mood-code" id="moodCode">MOOD / 01</span><h3 id="moodTitle">Тёплая сдержанность</h3><p id="moodDescription">Натуральное дерево, мягкий камень, приглушённый свет и спокойные переходы оттенков. Атмосфера, которая не требует внимания, но запоминается.</p><div class="swatches" id="moodSwatches"></div><a class="text-link" href="#brief">Обсудить своё настроение <b>↗</b></a></div></div>
+      </div>
+      <div class="moodbook-bottom"><span>LI / MATERIAL STUDY</span><span>ОБРАЗЫ ДЛЯ ПОИСКА, НЕ ГОТОВЫЕ ШАБЛОНЫ</span></div>
+    </section>
+
+    <section class="approach section-pad" id="approach">
+      <div class="section-head reveal"><div><p class="tiny-label">05 / ПРОЦЕСС</p><h2>От первого<br><em>разговора.</em></h2></div><p class="head-note">Прозрачная логика проекта.<br>Без лишних обещаний и случайных решений.</p></div>
+      <div class="process-grid reveal"><article class="process-item"><span>01 / LISTEN</span><b>01</b><h3>Слушаем</h3><p>Знакомимся, обсуждаем задачи, образ жизни и особенности объекта.</p></article><article class="process-item"><span>02 / STUDY</span><b>02</b><h3>Исследуем</h3><p>Изучаем исходные данные, ограничения и возможности пространства.</p></article><article class="process-item"><span>03 / SHAPE</span><b>03</b><h3>Формируем</h3><p>Находим планировочную и визуальную концепцию, согласуем направление.</p></article><article class="process-item"><span>04 / DETAIL</span><b>04</b><h3>Прорабатываем</h3><p>Уточняем детали и готовим материалы в согласованном составе проекта.</p></article></div>
+    </section>
+
+    <section class="faq section-pad" id="faq">
+      <div class="faq-title reveal"><p class="tiny-label">06 / FAQ</p><h2>Перед<br><em>стартом.</em></h2><p>Короткие ответы на вопросы, которые обычно возникают в начале.</p></div>
+      <div class="faq-list reveal"><details class="faq-item" open><summary><span>01</span><strong>Можно заказать только планировку?</strong><i>＋</i></summary><p>Да. Можно начать с планировочного решения, отдельно обсудить дизайн интерьера или выбрать комплексный формат. Состав фиксируется после знакомства с задачей.</p></details><details class="faq-item"><summary><span>02</span><strong>Что подготовить к первой встрече?</strong><i>＋</i></summary><p>Будут полезны план или размеры помещения, фотографии объекта, пожелания по функциям и несколько референсов. Если материалов пока нет — начнём с того, что уже известно.</p></details><details class="faq-item"><summary><span>03</span><strong>От чего зависит стоимость?</strong><i>＋</i></summary><p>От типа и состояния объекта, площади, сложности, исходной документации и глубины проработки. Поэтому корректную оценку можно дать только после обсуждения и изучения исходных данных.</p></details><details class="faq-item"><summary><span>04</span><strong>Можно изменить идею в процессе?</strong><i>＋</i></summary><p>Концепция обсуждается и согласуется на раннем этапе. Если задача меняется позже, отдельно оцениваем влияние изменений на состав и сроки работ.</p></details></div>
+    </section>
+
+    <section class="brief-section" id="brief">
+      <div class="brief-inner section-pad reveal">
+        <div class="brief-heading"><p class="tiny-label">07 / ВАША ИДЕЯ</p><h2>Давайте<br><em>обсудим.</em></h2><p>Соберите короткий бриф — так нам будет проще понять, с чего начать разговор.</p><div class="brief-aside">NO PRICE ESTIMATOR.<br>ONLY A GOOD FIRST QUESTION.</div></div>
+        <div class="brief-builder">
+          <div class="brief-step"><span class="brief-step-no">01</span><div><label>Что проектируем?</label><div class="choice-row" data-choice-group="object"><button class="choice is-selected" type="button" data-value="Квартира">Квартира</button><button class="choice" type="button" data-value="Дом">Дом</button><button class="choice" type="button" data-value="Коммерческое пространство">Коммерция</button><button class="choice" type="button" data-value="Другое">Другое</button></div></div></div>
+          <div class="brief-step"><span class="brief-step-no">02</span><div><label>Что вам сейчас нужно?</label><div class="choice-row" data-choice-group="service"><button class="choice is-selected" type="button" data-value="Планировка">Планировка</button><button class="choice" type="button" data-value="Дизайн интерьера">Дизайн</button><button class="choice" type="button" data-value="Комплексный проект">Комплексно</button><button class="choice" type="button" data-value="Пока не определился">Пока не знаю</button></div></div></div>
+          <div class="brief-step brief-note"><span class="brief-step-no">03</span><div><label for="briefMessage">Что важно учесть? <small>необязательно</small></label><textarea id="briefMessage" rows="3" placeholder="Например: хочется больше света, отдельную рабочую зону и место для хранения…"></textarea></div></div>
+          <div class="brief-actions"><button class="copy-brief" id="copyBrief" type="button">Скопировать бриф <span>↗</span></button><p id="copyStatus" aria-live="polite">Соберите вводные — мы продолжим разговор лично.</p></div>
+          <a class="brief-contact" id="briefContact" href="#contactLink">Перейти к контактам <span>↗</span></a>
         </div>
       </div>
     </section>
 
-    <section class="atelier-section section-wrap" id="atelier">
-      <div class="atelier-heading reveal">
-        <div><p class="section-kicker">06 / МАТЕРИАЛЬНАЯ ЛАБОРАТОРИЯ</p><h2>Выберите не стиль.<br><em>Ощущение.</em></h2></div>
-        <p class="section-side-note">Несколько визуальных направлений,<br>с которых может начаться разговор.</p>
-      </div>
-      <div class="atelier-lab reveal">
-        <div class="atelier-controls">
-          <div class="atelier-options" role="group" aria-label="Выбрать атмосферу">
-            <button class="mood-option is-active" type="button" data-mood="earth" aria-pressed="true"><span>01</span><strong>Тёплая сдержанность</strong><i>↗</i></button>
-            <button class="mood-option" type="button" data-mood="sculpt" aria-pressed="false"><span>02</span><strong>Скульптурная тишина</strong><i>↗</i></button>
-            <button class="mood-option" type="button" data-mood="classic" aria-pressed="false"><span>03</span><strong>Новая классика</strong><i>↗</i></button>
-          </div>
-          <div class="mood-description" aria-live="polite">
-            <div class="mood-meta"><span id="moodCode">LI / MOOD 01</span><span id="moodType">TACTILE MINIMALISM</span></div>
-            <h3 id="moodTitle">Тёплая сдержанность</h3>
-            <p id="moodDescription">Натуральное дерево, мягкий камень, приглушённый свет и спокойные переходы оттенков. Атмосфера, которая не требует внимания, но запоминается.</p>
-            <div class="mood-palette" id="moodPalette" aria-label="Цветовая палитра"></div>
-            <a class="line-link" href="#contact">Обсудить настроение <span>↗</span></a>
-          </div>
-        </div>
-        <div class="atelier-visual">
-          <img id="moodImage" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=88" alt="Тёплый интерьер с натуральными материалами">
-          <div class="atelier-image-frame"></div>
-          <div class="atelier-image-caption"><span id="moodImageLabel">WOOD / STONE / SOFT LIGHT</span><span>LI MATERIAL STUDY — 01</span></div>
-          <span class="atelier-image-index">01<span> / </span>03</span>
-        </div>
-      </div>
-      <p class="atelier-disclaimer">Это не готовые шаблоны и не ограниченный каталог стилей. Примеры показывают направление поиска — итоговая палитра и решения рождаются под конкретный объект.</p>
-    </section>
-
-    <section class="studio-section section-wrap" id="studio">
-      <div class="studio-visual reveal"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1500&q=88" alt="Сдержанный интерьер с тактильными фактурами" loading="lazy"><span class="image-label">MATERIAL STUDY / 03</span><span class="studio-stamp">LESS<br><em>BUT</em><br>BETTER.</span></div>
-      <div class="studio-copy reveal reveal-delay"><p class="section-kicker">07 / LI PROJECT</p><h2>У пространства<br>должен быть<br><em>свой голос.</em></h2><p>Мы соединяем эстетику и функциональность, чтобы создавать не просто красивые изображения, а продуманные сценарии жизни. Внимание к пропорциям, свету и материалам становится основой каждого решения.</p><div class="studio-facts"><div><strong>01</strong><span>Сначала смысл</span></div><div><strong>02</strong><span>Затем форма</span></div><div><strong>03</strong><span>В каждой детали — баланс</span></div></div><a class="line-link" href="#contact">Обсудить вашу задачу <span>↗</span></a></div>
-    </section>
-
-    <section class="process-section section-wrap reveal" id="process">
-      <div class="section-heading">
-        <div><p class="section-kicker">08 / КАК МЫ РАБОТАЕМ</p><h2>Путь от вопроса<br><em>к решению.</em></h2></div>
-        <p class="section-side-note">Без универсального рецепта.<br>С понятной логикой на каждом этапе.</p>
-      </div>
-      <div class="process-track">
-        <article class="process-step"><span class="process-index">01 / DIALOGUE</span><div class="process-marker">01</div><h3>Знакомство</h3><p>Разбираемся в задаче, привычках, ограничениях объекта и ожиданиях от будущего пространства.</p></article>
-        <article class="process-step"><span class="process-index">02 / RESEARCH</span><div class="process-marker">02</div><h3>Исследование</h3><p>Изучаем исходные данные, находим возможности и определяем, какие решения действительно важны.</p></article>
-        <article class="process-step"><span class="process-index">03 / CONCEPT</span><div class="process-marker">03</div><h3>Концепция</h3><p>Собираем планировочную и визуальную идею, сверяем направление и уточняем состав дальнейшей работы.</p></article>
-        <article class="process-step"><span class="process-index">04 / DETAIL</span><div class="process-marker">04</div><h3>Разработка</h3><p>Последовательно прорабатываем согласованный объём проекта и готовим материалы для следующего этапа реализации.</p></article>
-      </div>
-      <p class="process-note">Этапы и комплект материалов могут отличаться в зависимости от типа объекта и выбранной услуги.</p>
-    </section>
-
-    <section class="faq-section section-wrap reveal" id="faq">
-      <div class="faq-heading"><p class="section-kicker">09 / ЧАСТЫЕ ВОПРОСЫ</p><h2>До начала<br><em>разговора.</em></h2><p>Коротко о том, с чего обычно начинается работа над пространством.</p></div>
-      <div class="faq-list">
-        <details class="faq-item" open><summary><span>01</span><strong>Можно ли заказать только планировку?</strong><i>+</i></summary><div class="faq-answer"><p>Да, можно обсудить отдельное планировочное решение, дизайн интерьера или комплексный формат. Состав работ фиксируется после знакомства с задачей, чтобы в проект не попадали ненужные этапы.</p></div></details>
-        <details class="faq-item"><summary><span>02</span><strong>Что подготовить к первой встрече?</strong><i>+</i></summary><div class="faq-answer"><p>Помогут план или размеры помещения, фотографии объекта, пожелания по функциям и несколько референсов, которые вам близки. Если части материалов пока нет — начнём с того, что уже известно.</p></div></details>
-        <details class="faq-item"><summary><span>03</span><strong>От чего зависит состав проекта?</strong><i>+</i></summary><div class="faq-answer"><p>От состояния и типа объекта, исходной документации, сложности задачи, требуемой глубины проработки и того, какие решения вы хотите получить на выходе. Поэтому мы не обещаем универсальный пакет до обсуждения деталей.</p></div></details>
-        <details class="faq-item"><summary><span>04</span><strong>Можно ли изменить направление в процессе?</strong><i>+</i></summary><div class="faq-answer"><p>Ключевые решения лучше согласовать на этапе концепции. Если задача меняется позже, мы отдельно обсуждаем влияние изменений на сроки и объём работ — без неожиданных допущений.</p></div></details>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="contact-inner section-wrap reveal">
-        <div class="contact-top"><span class="section-kicker">10 / НАЧАТЬ ДИАЛОГ</span><span>HAVE A SPACE IN MIND?</span></div>
-        <h2>Создадим<br><em>необычное.</em></h2>
-        <div class="contact-bottom"><p>Расскажите о своей идее — вместе найдём форму, в которой ей будет хорошо.</p><a class="contact-link" id="contactLink" href="mailto:hello@example.com">Обсудить проект <span>↗</span></a></div>
-        <div class="contact-orbit" aria-hidden="true">LI / PROJECT / LI / PROJECT /</div>
-      </div>
+    <section class="contact-band" id="contact">
+      <div class="contact-inner section-pad"><div class="contact-overline"><span>LI PROJECT / LET'S MAKE SPACE</span><span>08 — CONTACT</span></div><h2>Ваше пространство.<br><em>Ваши правила.</em></h2><div class="contact-bottom"><p>Расскажите о задаче. Начнём с разговора — без шаблонных решений.</p><a href="#" class="contact-button" id="contactLink">Связаться со студией <b>↗</b></a></div><div class="contact-watermark">L/P</div></div>
     </section>
   </main>
 
+  <dialog class="service-dialog" id="serviceDialog" aria-labelledby="serviceModalTitle"><div class="dialog-shell"><div class="dialog-top"><span>LI PROJECT / SERVICE NOTES</span><button type="button" id="serviceModalClose" aria-label="Закрыть">×</button></div><div class="dialog-layout"><div class="dialog-index"><span>УСЛУГА</span><b id="serviceModalNumber">01</b><i>LI / PRACTICE</i></div><div class="dialog-body"><p class="tiny-label" id="serviceModalEyebrow"></p><h2 id="serviceModalTitle">Планировка</h2><p class="dialog-lead" id="serviceModalLead"></p><div class="dialog-sections"><div><label>ЧТО РЕШАЕМ</label><p id="serviceModalDescription"></p></div><div><label>ЧТО МОЖЕТ ВОЙТИ</label><ul id="serviceModalIncludes"></ul></div><div><label>РЕЗУЛЬТАТ</label><p id="serviceModalResult"></p></div><div><label>КОГДА ПОДХОДИТ</label><p id="serviceModalWhen"></p></div></div><div class="dialog-footer"><p>Финальный состав проекта согласуем после знакомства с объектом и исходными данными.</p><a href="#brief" id="serviceModalCta">Обсудить задачу <b>↗</b></a></div></div></div></div></dialog>
 
-  <dialog class="service-dialog" id="serviceDialog" aria-labelledby="serviceModalTitle">
-    <div class="service-dialog-shell">
-      <div class="dialog-topline"><span>LI / SERVICE NOTES</span><button class="dialog-close" id="serviceModalClose" type="button" aria-label="Закрыть окно">×</button></div>
-      <div class="dialog-main">
-        <div class="dialog-index"><span>УСЛУГА</span><strong id="serviceModalNumber">01</strong></div>
-        <div class="dialog-copy">
-          <p class="section-kicker" id="serviceModalEyebrow">ПРОСТРАНСТВО И ЛОГИКА</p>
-          <h2 id="serviceModalTitle">Планировка</h2>
-          <p class="dialog-lead" id="serviceModalLead"></p>
-          <div class="dialog-info-grid">
-            <section><span class="dialog-label">ЧТО РЕШАЕМ</span><p id="serviceModalDescription"></p></section>
-            <section><span class="dialog-label">ЧТО МОЖЕТ ВОЙТИ</span><ul id="serviceModalIncludes"></ul></section>
-            <section><span class="dialog-label">ЧТО ВЫ ПОЛУЧАЕТЕ</span><p id="serviceModalResult"></p></section>
-            <section><span class="dialog-label">КОГДА ПОДХОДИТ</span><p id="serviceModalWhen"></p></section>
-          </div>
-          <div class="dialog-bottom"><p>Точный состав материалов и этапов согласуем после знакомства с объектом и вашей задачей.</p><a class="button button-rust" id="serviceModalCta" href="#contact">Обсудить эту услугу <span>↗</span></a></div>
-        </div>
-      </div>
-    </div>
-  </dialog>
-
-  <footer class="site-footer section-wrap"><a class="brand brand-footer" href="#top"><span class="brand-symbol" aria-hidden="true"><i></i><b></b><em></em></span><span class="brand-word">LI<span>PROJECT</span></span></a><span>© <span id="yearNow"></span> LI PROJECT</span><a class="footer-top" href="#top">В НАЧАЛО ↑</a></footer>
+  <footer class="footer"><a class="wordmark" href="#top"><span class="wordmark-symbol"><i></i><b></b></span><span class="wordmark-name">li<span>project</span></span></a><span>© <span id="yearNow"></span> LI PROJECT</span><span>DESIGNED TO FEEL DIFFERENT.</span><a href="#top">НАВЕРХ ↑</a></footer>
 
   <script src="assets/projects.js"></script>
   <script src="assets/config.js"></script>
